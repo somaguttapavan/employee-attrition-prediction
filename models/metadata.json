@@ -1,0 +1,18 @@
+{
+  "best_model": "Logistic Regression",
+  "target": "Attrition",
+  "drop_columns": [
+    "EmployeeCount",
+    "EmployeeNumber",
+    "Over18",
+    "StandardHours"
+  ],
+  "risk_thresholds": {
+    "Low": "0-24.99",
+    "Medium": "25-49.99",
+    "High": "50-74.99",
+    "Critical": "75-100"
+  },
+  "train_rows": 1176,
+  "test_rows": 294
+}
